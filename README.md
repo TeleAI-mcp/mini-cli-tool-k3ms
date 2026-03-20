@@ -1,2 +1,3 @@
-# mini-cli-tool-k3ms
-A command-line tool for modern development workflows
+# Mini Cli Tool K3Ms
+
+A command-line tool for modern development workflows.
